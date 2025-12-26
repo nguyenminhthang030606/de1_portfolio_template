@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+}
+.header{
+    padding: 0 50px;
+}
+
+main {
+    align-items: center;
+    margin-top: 100px;
+}
+.container{
+    width: 1080px;
+    margin-bottom: 50px;
+}
+.container img{
+    width: 495px;
+    height: 330px;    
+}
+
+.fisrt-text {
+    font-size: 20px;
+}
+
+.second-text {
+    font-size: 80px;
+}
+
+.text-three {
+    font-size: 18px;
+}
+.card{
+    width: 249px;
+    top: 100px;
+}
+.hover-img:hover {
+
+     transform: scale(1.05);
+     transition: transform 0.3s ease;
+ }
+
+ .hover-cha {
+     overflow: hidden;
+     align-items: center;
+     text-align: center;
+ }
+ .hover-cha img{
+    margin-bottom: 40px;
+ }
+
+ .hover-cha:hover img {
+     transform: scale(1.05);
+ }
+ .cards{
+    width: 315px;
+    height: 407px;
+    line-height: 1.5;
+ }
+ .top{
+    margin-bottom:  80px;
+ }
+.border-one{
+    margin-top: 30px;
+    border-bottom: 3px solid #ccc;
+}
+.newsletter-box .form-control {
+    background-color: #1a2235 !important;
+    border-color: #2d3748 !important;
+    color: white !important;
+}
+
+.newsletter-box .form-control::placeholder {
+    color: #4a5568;
+}
+footer{
+    width: 1080px;
+    height: 529px;
+}
+.text-footer{
+    font-size: 32px;
+    line-height: 42px;
+}
+@media (max-width: 375px){
+    body{
+        text-align: center;
+    }
+.container{
+    flex-wrap: wrap;
+}
+}
